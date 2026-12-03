@@ -1,7 +1,6 @@
 // const { default: mongoose } = require("mongoose");
 const mongoose = require ("mongoose");
-mongoose.connect("mongodb+srv://shuklaprashant8960_db_user:Orw1Zn6uxmqLlZPZ@cluster0.bgfifkc.mongodb.net/course_selling")
-
+mongoose.connect(process.env.MONGO_URL);
 const schema =mongoose.Schema;
 const ObjectId = mongoose.Types.ObjectId;
 
